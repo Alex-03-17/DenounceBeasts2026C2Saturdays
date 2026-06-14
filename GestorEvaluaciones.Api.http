@@ -1,0 +1,6 @@
+@GestorEvaluaciones.Api_HostAddress = http://localhost:5172
+
+GET {{GestorEvaluaciones.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
